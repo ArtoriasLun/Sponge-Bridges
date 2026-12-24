@@ -26,11 +26,10 @@ deploys on its own.
 
 | | |
 |---|---|
-| `index.html` · `philosophy.html` · `game-wiki.html` · `support.html` | The four pages |
+| `index.html` · `support.html` · `404.html` | The pages |
 | `js/*-lang-*.js` | Per-page translation dictionaries, keyed by `data-i18n` |
 | `js/sparks.js` | The ember particle layer, shared by every page |
 | `js/media.js` + `media.json` | Images and video, from [`images/`](images/) |
-| `js/store-copy.js` + [`store/`](store/) | Blurbs read straight from the Steam export |
 
-The two folders above have their own README. Read those before adding a
-screenshot or changing the store blurb — both are more automatic than they look.
+[`images/`](images/) has its own README. Read it before adding a screenshot —
+it is more automatic than it looks.

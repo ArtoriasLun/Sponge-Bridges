@@ -7,32 +7,6 @@ write it or think about it.**
 The whole workflow is one sentence: **put the file in the right folder, push it,
 and it shows up on the site.**
 
-## `images/news/` — announcement header images
-
-One image per announcement. **The filename must be the announcement's id:**
-
-```
-images/news/demo-v01.jpg     → appears on the "Demo v0.1 — Coming October 1" post
-```
-
-It shows up in two places at once: at the top of the article on the news page,
-and in the "Latest News" card on the homepage. Leaving it out is fine — the post
-simply has no header image.
-
-Current announcement ids:
-
-| id | Announcement |
-|---|---|
-| `demo-v01` | Sponge Bridges Demo v0.1 — Coming October 1! |
-
-**Any aspect ratio works.** The page does not crop; the image keeps its own
-proportions and fills the card's width. A Steam-shaped 1920×622 banner and an
-ordinary 16:9 both show in full, so wordmarks never get cut off.
-
-**One id, one file.** If both `demo-v01.jpg` and `demo-v01.webp` exist, only the
-last one wins — delete the old file when you replace an image. The Actions log
-prints a WARN if this ever happens.
-
 ## `images/gallery/` — screenshots and video
 
 Anything in here joins the homepage carousel, **sorted by filename**, so prefix
