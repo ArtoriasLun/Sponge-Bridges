@@ -27,9 +27,11 @@ deploys on its own.
 | | |
 |---|---|
 | `index.html` · `support.html` · `404.html` | The pages |
+| `js/site-config.js` | Social links and the launch switch — the one file to edit on launch day |
 | `js/*-lang-*.js` | Per-page translation dictionaries, keyed by `data-i18n` |
+| `js/brand-icons.js` | Social brand marks (Simple Icons, CC0) |
 | `js/sparks.js` | The ember particle layer, shared by every page |
-| `js/media.js` + `media.json` | Images and video, from [`images/`](images/) |
+| `media.json` | The list of files in `images/gallery/`, rebuilt by GitHub Actions |
 
-[`images/`](images/) has its own README. Read it before adding a screenshot —
-it is more automatic than it looks.
+[`images/`](images/) has its own README. It lists every picture slot on the
+homepage and the path each file goes to.
