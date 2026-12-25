@@ -12,8 +12,6 @@ var HOME_I18N_EN = {
   'door.playSub': 'Play small pieces of the game\'s systems, or take the prompt behind each. Not the full game.',
   'prog.title': 'In development',
   'prog.updated': 'Updated',
-  'prog.next': 'Next: ',
-  'prog.done': 'Done',
   'nav.support': 'Support',
   'qq': '',
   'a11y.trailer': 'Trailer',

@@ -12,8 +12,6 @@ var HOME_I18N_ZH = {
   'door.playSub': '游戏系统的小片段，可以试玩，也可以拿走提示词。不是完整游戏',
   'prog.title': '开发进度',
   'prog.updated': '更新于',
-  'prog.next': '下一步：',
-  'prog.done': '已完成',
   'nav.support': '联系支持',
   'qq': 'QQ 群 <b>437182032</b>',
   'a11y.trailer': '预告片',

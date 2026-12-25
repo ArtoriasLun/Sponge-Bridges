@@ -24,7 +24,7 @@ use the [support form](https://spongebridges.com/support.html) instead.
 Plain static HTML — no build step. Open a file, edit it, push it; GitHub Pages
 deploys on its own.
 
-Pages load their scripts and styles as `name.js?v=202612248`. After changing any of
+Pages load their scripts and styles as `name.js?v=202612249`. After changing any of
 those files, change that number in every page, or returning visitors keep the old
 copy for a while (new words then show up in English only).
 
@@ -35,7 +35,7 @@ copy for a while (new words then show up in English only).
 | `js/prompts.js` | The prompt shown beside each sample |
 | `js/vendor/` | three.js (MIT), used by the 3D samples |
 | `js/site-config.js` | Social links and the launch switch — the one file to edit on launch day |
-| `js/progress.js` | The "In development" batteries on the home page: finished steps and the date |
+| `js/progress.js` | The "In development" batteries on the home page: how full each one is, and the date |
 | `js/*-lang-*.js` | Per-page translation dictionaries, keyed by `data-i18n` |
 | `js/brand-icons.js` | Social brand marks (Simple Icons, CC0) |
 | `js/sparks.js` | The ember particle layer, shared by every page |
