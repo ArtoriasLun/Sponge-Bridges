@@ -1,0 +1,43 @@
+{
+  "generated": "2026-12-24T01:41:59Z",
+  "gallery": [
+    {
+      "src": "images/gallery/01-night-rain-moose.jpg",
+      "name": "01-night-rain-moose",
+      "type": "image"
+    },
+    {
+      "src": "images/gallery/02-four-classes-two-bosses.jpg",
+      "name": "02-four-classes-two-bosses",
+      "type": "image"
+    },
+    {
+      "src": "images/gallery/03-many-eyed-boss.jpg",
+      "name": "03-many-eyed-boss",
+      "type": "image"
+    },
+    {
+      "src": "images/gallery/04-city-delivery.jpg",
+      "name": "04-city-delivery",
+      "type": "image"
+    },
+    {
+      "src": "images/gallery/05-pink-woods.jpg",
+      "name": "05-pink-woods",
+      "type": "image"
+    },
+    {
+      "src": "images/gallery/06-motorbike-dust.jpg",
+      "name": "06-motorbike-dust",
+      "type": "image"
+    },
+    {
+      "src": "images/gallery/07-four-classes-clip.mp4",
+      "name": "07-four-classes-clip",
+      "type": "video"
+    }
+  ],
+  "news": {
+    "demo-v01": "images/news/demo-v01.jpg"
+  }
+}

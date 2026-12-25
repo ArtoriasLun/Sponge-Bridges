@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Maker — Sponge Bridges</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="description" content="Sponge Bridges — free playable demo.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600&family=ZCOOL+QingKe+HuangYou&display=swap">
+<link rel="stylesheet" href="play.css?v=202612248">
+<style>
+body{overflow:auto}#wrap{min-height:100%;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+#stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}#cv{position:absolute}
+#side{background:var(--white);border-left:1.5px solid var(--line);padding:66px clamp(16px,3vw,36px) 28px;display:flex;flex-direction:column;gap:14px;user-select:text}
+#side h1{font-weight:400;font-size:clamp(34px,4vw,54px);line-height:1}
+.opt{display:grid;grid-template-columns:4.6em 44px minmax(0,1fr) 44px;align-items:center;gap:6px}.opt span{font-size:15px}.opt b{text-align:center;font-weight:600;font-size:16px}.opt button{height:44px;border:1.5px solid var(--line);font-size:16px}.opt button:hover{background:var(--amber)}
+.sw{display:grid;grid-template-columns:4.6em minmax(0,1fr);align-items:center;gap:6px;font-size:15px}.sw div{display:flex;flex-wrap:wrap;gap:6px}.sw button{width:34px;height:34px;border:1.5px solid var(--line)}.sw .on{outline:3px solid var(--amber);outline-offset:1px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}.acts .go,.acts .alt{padding:0 22px}
+#turn{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;gap:8px;z-index:3}#turn button{min-height:46px;padding:0 18px;background:var(--white);border:1.5px solid var(--line);font-size:15px}#turn button:hover{background:var(--amber)}
+@media(max-width:820px){#wrap{grid-template-columns:minmax(0,1fr)}#stage{height:46vh;height:46svh;z-index:2}#side{border:0;border-top:1.5px solid var(--line);padding-top:18px}#turn{bottom:12px}}
+</style>
+</head>
+<body>
+<a class="kback" href="../play.html" data-t="k.back">All samples</a>
+<div class="kbar"></div>
+<div id="wrap">
+  <div id="stage"><canvas id="cv"></canvas><div id="turn"><button type="button" id="rot" data-t="m.turn">Turn</button><button type="button" id="gait" data-t="m.walk">Walk</button></div></div>
+  <section id="side"><h1 data-t="m.title">Make a person</h1><p class="tag" data-t="k.tag"></p><div id="opts"></div><div class="acts"><button class="go" id="rnd" type="button" data-t="m.random">Surprise me</button><a class="alt" href="https://store.steampowered.com/app/5163770/Sponge_Bridges/" target="_blank" rel="noopener" data-t="k.steam">Full game on Steam</a></div></section>
+</div>
+<script src="../js/px-world.js?v=202612248"></script>
+<script src="../js/px-figure.js?v=202612248"></script>
+<script src="../js/play-kit.js?v=202612248"></script>
+<script src="../js/play-maker.js?v=202612248"></script>
+</body>
+</html>

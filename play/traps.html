@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Traps — Sponge Bridges</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="description" content="Sponge Bridges — free playable demo.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600&family=ZCOOL+QingKe+HuangYou&display=swap">
+<link rel="stylesheet" href="play.css?v=202612248">
+<style>
+#hint{position:absolute;left:50%;bottom:clamp(18px,5vh,44px);transform:translateX(-50%);max-width:min(92vw,560px);padding:8px 18px;background:var(--white);border:1.5px solid var(--line);font-size:16px;text-align:center}
+.touch button{width:66px;height:66px;font-size:22px!important}#ku{left:84px;bottom:158px}#kl{left:14px;bottom:88px}#kr{left:154px;bottom:88px}#kd{left:84px;bottom:18px}#kz{right:14px;bottom:18px;width:auto!important;padding:0 18px;font-size:15px!important}
+@media(pointer:coarse){#hint{bottom:auto;top:138px}}
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas>
+<a class="kback" href="../play.html" data-t="k.back">All demos</a>
+<div class="kbar"></div>
+<div class="hud" id="hud" hidden><div class="nums"><b id="n1"><i style="font-style:normal"></i><small></small></b><span id="n2"></span></div><div id="hint"></div><div id="pop" aria-live="polite"></div></div>
+<div class="touch" id="touch" hidden><button id="ku" type="button">▲</button><button id="kl" type="button">◀</button><button id="kr" type="button">▶</button><button id="kd" type="button">▼</button><button id="kz" type="button" data-t="t.retry">Restart</button></div>
+<section class="panel" id="start">
+  <h1 data-t="t.title">Traps</h1>
+  <p class="tag" data-t="k.tag"></p>
+  <p class="how keys"><span><kbd>WASD</kbd><span data-t="t.k1"></span></span><span><kbd>R</kbd><span data-t="t.retry"></span></span></p>
+  <p class="how"><span data-t="t.k2"></span></p>
+  <div class="row"><button class="go" id="go" type="button" data-t="k.start">Play</button></div>
+</section>
+<section class="panel" id="end" hidden>
+  <h1 id="why"></h1>
+  <div class="res" id="res"></div>
+  <div class="row"><button class="go" id="again" type="button" data-t="k.again">Play again</button><a class="alt" href="https://store.steampowered.com/app/5163770/Sponge_Bridges/" target="_blank" rel="noopener" data-t="k.steam">Full game on Steam</a></div>
+</section>
+
+<script src="../js/vendor/three-0.149.0.min.js"></script>
+<script src="../js/px-world.js?v=202612248"></script>
+<script src="../js/px-figure.js?v=202612248"></script>
+<script src="../js/play-kit.js?v=202612248"></script>
+<script src="../js/traps-core.js?v=202612248"></script>
+<script src="../js/play-traps.js?v=202612248"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Drive — Sponge Bridges</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="description" content="Sponge Bridges — free playable demo.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600&family=ZCOOL+QingKe+HuangYou&display=swap">
+<link rel="stylesheet" href="play.css?v=202612248">
+<style>
+.time{padding:4px 16px;background:var(--white);border:1.5px solid var(--line);position:absolute;right:clamp(12px,3vw,28px);top:64px;font-weight:500;font-size:clamp(30px,5vw,46px);line-height:1}.time.low{color:var(--red)}
+#arrow{position:absolute;left:50%;top:clamp(110px,18vh,150px);width:0;height:0;margin-left:-16px;border:16px solid transparent;border-top:0;border-bottom:34px solid var(--amber);transform-origin:50% 60%}
+#dl,#dr{bottom:30px;width:78px;height:78px;font-size:28px!important}#dl{left:14px}#dr{left:102px}#dg,#db{right:14px;width:86px;height:78px}#dg{bottom:30px}#db{bottom:118px}
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas>
+<a class="kback" href="../play.html" data-t="k.back">All demos</a>
+<div class="kbar"></div>
+<div class="hud" id="hud" hidden><div class="time" id="time"></div><div id="arrow"></div><div class="nums"><b id="n1"></b><span id="n2"></span></div><div id="pop" aria-live="polite"></div></div>
+<div class="touch" id="touch" hidden><button id="dl" type="button" data-ta="d.left">◀</button><button id="dr" type="button" data-ta="d.right">▶</button><button id="dg" type="button" data-t="d.gas">Go</button><button id="db" type="button" data-t="d.brake">Brake</button></div>
+<section class="panel" id="start">
+  <h1 data-t="d.title">Drive</h1>
+  <p class="tag" data-t="k.tag"></p>
+  <p class="goal" data-t="d.goal"></p>
+  <p class="how keys"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span data-t="d.k1"></span></span><span><kbd>Space</kbd><span data-t="d.k2"></span></span><span><kbd>R</kbd><span data-t="d.k4"></span></span></p>
+  <p class="how touchonly"><span data-t="d.k3"></span></p>
+  <div class="row"><button class="go" id="go" type="button" data-t="k.start">Play</button></div>
+</section>
+<section class="panel" id="end" hidden>
+  <h1 id="why"></h1>
+  <div class="res" id="res"></div>
+  <div class="row"><button class="go" id="again" type="button" data-t="k.again">Play again</button><a class="alt" href="https://store.steampowered.com/app/5163770/Sponge_Bridges/" target="_blank" rel="noopener" data-t="k.steam">Full game on Steam</a></div>
+</section>
+
+<script src="../js/vendor/three-0.149.0.min.js"></script>
+<script src="../js/px-world.js?v=202612248"></script>
+<script src="../js/px-figure.js?v=202612248"></script>
+<script src="../js/play-kit.js?v=202612248"></script>
+<script src="../js/play-drive.js?v=202612248"></script>
+</body>
+</html>

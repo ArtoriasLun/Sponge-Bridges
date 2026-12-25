@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Balance — Sponge Bridges</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="description" content="Sponge Bridges — playable demo: carry the load.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600&family=ZCOOL+QingKe+HuangYou&display=swap">
+<link rel="stylesheet" href="play.css?v=202612248">
+<style>
+#stage{position:fixed;inset:0}#cv{position:absolute;inset:auto;left:0;top:0}#hair{position:fixed;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
+.nums #c.over{color:#b8370f;font-weight:600}
+.bars{display:grid;grid-template-columns:auto 118px;gap:5px 9px;align-items:center;margin-top:7px;font-family:var(--mono);font-size:13px}.nums .bars span{font-size:13px}.bars div{height:11px;border:1.5px solid var(--line);background:var(--white)}.bars i{display:block;height:100%;background:var(--red)}.bars #fd{background:var(--amber)}.bars .cut{animation:cut .5s steps(2) infinite}@keyframes cut{50%{background:#f2b0a6}}
+.time{position:absolute;left:50%;top:14px;transform:translateX(-50%);min-width:84px;padding:4px 14px 6px;text-align:center;font-size:34px;font-weight:600;line-height:1.1;background:var(--white);border:1.5px solid var(--line)}.time.low{background:var(--red);color:var(--white)}
+#map{position:absolute;right:clamp(12px,3vw,28px);top:64px;width:min(210px,38vw);height:auto;border:1.5px solid var(--line);image-rendering:pixelated}
+.gauge{position:absolute;left:50%;bottom:clamp(18px,4.5vh,44px);width:min(64vw,460px);transform:translateX(-50%)}
+.track{position:relative;height:18px;background:var(--white);border:1.5px solid var(--line)}.track i{position:absolute;top:0;bottom:0;width:14.3%;background:#e7a79f}.track i.l{left:0}.track i.r{right:0}.track u{position:absolute;left:50%;top:-6px;bottom:-6px;width:1.5px;margin-left:-.75px;background:var(--line)}
+#needle{position:absolute;top:-9px;bottom:-9px;left:50%;width:10px;margin-left:-5px;background:var(--amber);border:1.5px solid var(--line);will-change:transform}.bad #needle{background:var(--red)}
+#pop{top:19%}
+.touch button{height:70px}#tl,#tr{width:74px;bottom:76px;font-size:24px!important}#tl{right:96px}#tr{right:14px}#tf,#tc,#tn{width:62px;height:56px;bottom:158px}#tf{right:14px}#tc{right:84px}#tn{right:154px}#tc.on,#tn.on{background:var(--amber)}
+@media(max-width:560px){.time{top:62px;left:auto;right:12px;transform:none;min-width:62px;font-size:26px}#map{top:118px}#pop{top:33%}.bars{grid-template-columns:auto 84px}}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="cv"></canvas></div>
+<a class="kback" href="../play.html" data-t="k.back">All demos</a>
+<div class="kbar"></div>
+
+<canvas id="hair"></canvas>
+<div class="hud" id="hud" hidden>
+  <div class="time" id="time"></div>
+  <div class="nums"><b><i id="m" style="font-style:normal">0</i><small>kg</small></b><span id="c"></span><div class="bars"><span data-t="b.hp"></span><div><i id="hp"></i></div><span data-t="b.food"></span><div><i id="fd"></i></div></div></div>
+  <canvas id="map" width="450" height="300"></canvas>
+  <div id="pop" aria-live="polite"></div>
+  <div class="gauge" id="gauge"><div class="track"><i class="l"></i><i class="r"></i><u></u><div id="needle"></div></div></div>
+</div>
+<div class="touch" id="touch" hidden><button id="tn" type="button" data-t="b.run">Run</button><button id="tc" type="button" data-t="b.crouch">Crouch</button><button id="tf" type="button" data-t="b.use">Take</button><button id="tl" type="button" aria-label="Lean left">◀</button><button id="tr" type="button" aria-label="Lean right">▶</button></div>
+
+<section class="panel" id="start">
+  <h1 data-t="b.title">Balance</h1>
+  <p class="tag" data-t="k.tag"></p>
+  <p class="goal" data-t="b.goal"></p>
+  <p class="how keys"><span><kbd>WASD</kbd><span data-t="b.k0"></span></span><span><kbd data-t="b.kl"></kbd><kbd data-t="b.kr"></kbd><span data-t="b.k1"></span></span><span><kbd>F</kbd><span data-t="b.k4"></span></span><span><kbd>C</kbd><span data-t="b.k2"></span></span><span><kbd>X</kbd><span data-t="b.k3"></span></span><span><kbd>R</kbd><span data-t="b.k5"></span></span></p>
+  <p class="how touchonly"><span data-t="b.touch"></span></p>
+  <div class="row"><button class="go" id="go" type="button" data-t="k.start">Play</button></div>
+</section>
+<section class="panel" id="end" hidden>
+  <h1 id="why"></h1>
+  <div class="res" id="res"></div>
+  <div class="row"><button class="go" id="again" type="button" data-t="k.again">Play again</button><a class="alt" href="https://store.steampowered.com/app/5163770/Sponge_Bridges/" target="_blank" rel="noopener" data-t="k.steam">Full game on Steam</a></div>
+</section>
+
+<script src="../js/vendor/three-0.149.0.min.js"></script>
+<script src="../js/px-figure.js?v=202612248"></script>
+<script src="../js/play-kit.js?v=202612248"></script>
+<script src="../js/px-world.js?v=202612248"></script>
+<script src="../js/haul-core.js?v=202612248"></script>
+<script src="../js/play-balance.js?v=202612248"></script>
+</body>
+</html>

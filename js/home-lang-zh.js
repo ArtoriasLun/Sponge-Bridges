@@ -1,0 +1,23 @@
+var HOME_I18N_ZH = {
+  'page.doctitle': 'Sponge Bridges',
+  'status.pre': '抢先体验 · 12 月 25 日',
+  'status.out': '抢先体验 · 现已发售',
+  'cta.pre': '加入 Steam 愿望单',
+  'cta.out': '前往 Steam 获取',
+  'band.deliver': '送货',
+  'band.fight': '战斗',
+  'band.drive': '驾驶',
+  'band.hunt': '讨伐',
+  'door.play': '免费试玩小样',
+  'door.playSub': '游戏系统的小片段，可以试玩，也可以拿走提示词。不是完整游戏',
+  'prog.title': '开发进度',
+  'prog.updated': '更新于',
+  'prog.next': '下一步：',
+  'prog.done': '已完成',
+  'nav.support': '联系支持',
+  'qq': 'QQ 群 <b>437182032</b>',
+  'a11y.trailer': '预告片',
+  'a11y.prev': '上一张',
+  'a11y.next': '下一张',
+  'a11y.close': '关闭'
+};
