@@ -1,6 +1,6 @@
 var HOME_I18N_ZH = {
   'page.doctitle': 'Sponge Bridges',
-  'status.pre': '抢先体验 · 12 月 25 日',
+  'status.pre': '抢先体验 · 12 月 26 日',
   'status.out': '抢先体验 · 现已发售',
   'cta.pre': '加入 Steam 愿望单',
   'cta.out': '前往 Steam 获取',

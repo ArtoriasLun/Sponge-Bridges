@@ -1,6 +1,6 @@
 var HOME_I18N_EN = {
   'page.doctitle': 'Sponge Bridges',
-  'status.pre': 'Early Access · Dec 25',
+  'status.pre': 'Early Access · Dec 26',
   'status.out': 'Out now · Early Access',
   'cta.pre': 'Wishlist on Steam',
   'cta.out': 'Get it on Steam',
